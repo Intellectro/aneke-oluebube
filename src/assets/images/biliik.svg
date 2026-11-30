@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="none">
+  <rect width="320" height="180" rx="10" fill="#0B1220"/>
+  <rect x="0.5" y="0.5" width="319" height="179" rx="9.5" stroke="#1E293B"/>
+  <!-- Balance banner -->
+  <rect x="16" y="14" width="288" height="54" rx="8" fill="#112B3A" stroke="#1E3A4C"/>
+  <rect x="28" y="25" width="52" height="6" rx="3" fill="#94A3B8"/>
+  <rect x="28" y="38" width="106" height="14" rx="4" fill="#5BE3CE"/>
+  <rect x="226" y="30" width="64" height="22" rx="11" fill="#5BE3CE"/>
+  <rect x="240" y="38" width="36" height="6" rx="3" fill="#0F172A"/>
+  <!-- 4 VTU Service Tiles (Airtime, Data, e-SIM, Game Voucher) -->
+  <rect x="16" y="80" width="66" height="84" rx="8" fill="#111C30" stroke="#1E293B"/>
+  <circle cx="49" cy="108" r="14" fill="#112B3A"/>
+  <path d="M44 108h10M49 103v10" stroke="#5BE3CE" stroke-width="2" stroke-linecap="round"/>
+  <rect x="30" y="132" width="38" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="35" y="144" width="28" height="4" rx="2" fill="#64748B"/>
+
+  <rect x="90" y="80" width="66" height="84" rx="8" fill="#111C30" stroke="#1E293B"/>
+  <circle cx="123" cy="108" r="14" fill="#112B3A"/>
+  <path d="M116 112c2-4 12-4 14 0M119 107c1.5-2.5 6.5-2.5 8 0" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="108" y="132" width="30" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="105" y="144" width="36" height="4" rx="2" fill="#64748B"/>
+
+  <rect x="164" y="80" width="66" height="84" rx="8" fill="#111C30" stroke="#1E293B"/>
+  <circle cx="197" cy="108" r="14" fill="#112B3A"/>
+  <rect x="190" y="101" width="14" height="14" rx="3" stroke="#A78BFA" stroke-width="2"/>
+  <rect x="181" y="132" width="32" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="178" y="144" width="38" height="4" rx="2" fill="#64748B"/>
+
+  <rect x="238" y="80" width="66" height="84" rx="8" fill="#111C30" stroke="#1E293B"/>
+  <circle cx="271" cy="108" r="14" fill="#112B3A"/>
+  <path d="M265 108h12M268 105v6M274 106h.01M274 110h.01" stroke="#F472B6" stroke-width="2" stroke-linecap="round"/>
+  <rect x="252" y="132" width="38" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="256" y="144" width="30" height="4" rx="2" fill="#64748B"/>
+</svg>

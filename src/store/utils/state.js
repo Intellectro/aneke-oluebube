@@ -61,6 +61,56 @@ export default {
     projects: [
         {
             id: 1,
+            _title: "Salesive — Merchant & Admin Dashboard",
+            _content: "Salesive is an all-in-one e-commerce and sales automation platform for African SMEs and online merchants. I built and maintained the frontend merchant dashboard and admin dashboard, implementing data-rich tables, server-state caching, and responsive management workflows for orders, inventory, and store operations.",
+            _image: "../../assets/images/salesive.svg",
+            _link: "https://app.salesive.com",
+            _langs: ["ReactJS", "TanStack Query", "TanStack Table", "Shadcn UI"]
+        },
+        {
+            id: 2,
+            _title: "Biliik — Digital Utility & VTU Platform",
+            _content: "Biliik is a VTU and digital utility platform where users can seamlessly purchase airtime, data bundles, e-SIMs, game vouchers, and more. Built end-to-end with a reactive Vue frontend and an asynchronous Node.js backend powered by Redis and BullMQ job queues for reliable transaction processing.",
+            _image: "../../assets/images/biliik.svg",
+            _link: "https://biliik.vercel.app",
+            _langs: ["VueJS", "Pinia", "ExpressJS", "BullMQ", "Redis", "MongoDB"]
+        },
+        {
+            id: 3,
+            _title: "Gyvio — Social Rewards Platform",
+            _content: "Gyvio is a social rewards platform where brands pay users for their attention and engagement. I handled core social features including interactive social feeds, comments, and liking flows—combining smooth GSAP animations with responsive client-server state synchronization.",
+            _image: "../../assets/images/gyvio.svg",
+            _link: "https://gyvio.app",
+            _langs: ["ReactJS", "TanStack", "GSAP"]
+        },
+        {
+            id: 4,
+            _title: "Clipframe — Browser Video Trimmer & Cropper",
+            _content: "Clipframe is a browser-based video utility for trimming videos and clipping borders directly on the client. I engineered the entire project from scratch, combining WebAssembly-powered FFmpeg processing with IntersectionObserver for smooth media playback and editing without server uploads.",
+            _image: "../../assets/images/clipframe.svg",
+            _link: "https://intellectro-clipframe.vercel.app",
+            _langs: ["ReactJS", "IntersectionObserver", "@ffmpeg/core", "@ffmpeg/ffmpeg", "@ffmpeg/utils"]
+        },
+        {
+            id: 5,
+            _title: "Medirian — Local Places Discovery App",
+            _content: "Medirian helps users discover great spots—such as restaurants, gyms, and local hotspots—within their region. I handled the entire project end-to-end, integrating Google Maps API and Leaflet to deliver interactive regional mapping and effortless place discovery.",
+            _image: "../../assets/images/medirian.svg",
+            _link: "https://intellectro-medirian.vercel.app",
+            _langs: ["ReactJS", "Tailwindcss", "Google Maps API", "Leaflet"]
+        },
+        {
+            id: 6,
+            _title: "Vendor — Salesive Client E-Commerce Storefront",
+            _content: "Vendor is a custom e-commerce storefront template built within the Salesive ecosystem for a client. I built the entire project end-to-end—implementing responsive product browsing, client-side state management, cached data fetching, and fluid GSAP motion.",
+            _image: "../../assets/images/vendor.svg",
+            _link: "https://demo.vendor.com.ng",
+            _langs: ["ReactJS", "TanStack Query", "React Router", "Zustand", "GSAP"]
+        }
+    ],
+    pastProjects: [
+        {
+            id: 1,
             _title: "Building a VTU app",
             _content: "SUBZPAY is a VTU app that allows users to buy and sell DATA and AIRTIME, convert AIRTIME into REAL MONEY, purchase GIFT CARD, GAME CPs, E-TOKEN, and much more. I'm still actively working on it and expect to complete it soon.",
             _image: "../../assets/images/subzpay.png",

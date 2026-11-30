@@ -1,6 +1,7 @@
 <script setup>
-    import {computed, onBeforeMount, onMounted, reactive, ref, useTemplateRef} from "vue";
+    import {computed, onBeforeMount, onMounted, reactive, ref, useTemplateRef, watch} from "vue";
     import { useStore } from "vuex";
+    import { useRoute } from "vue-router";
 
     const customizeScrollbar = reactive({
         scrollbarWidth: "thin",
@@ -9,6 +10,7 @@
 
     const viewStatus = ref(window.matchMedia("(max-width: 768px)"));
     const store = useStore();
+    const route = useRoute();
 
     const sectionsTopUpdater = computed(() => store.getters.sectionoffsets);
 
@@ -22,9 +24,19 @@
 
     const pageScroller = useTemplateRef("page-scroll-handler");
 
+    watch(() => route.path, () => {
+        if (pageScroller.value) {
+            pageScroller.value.scrollTop = 0;
+        }
+        store.dispatch("handleShowNav", false);
+    });
+
     const handlePageScroll = (e) => {
         const _topvalue = e.currentTarget.scrollTop;
         store.dispatch("handleShowNav", false);
+        if (route.path !== "/" || !sectionsTopUpdater.value || sectionsTopUpdater.value.length < 3) {
+            return;
+        }
         const _bioTopVal = sectionsTopUpdater.value[0]._currentTop;
         const _expTopVal = sectionsTopUpdater.value[1]._currentTop;
         const _proTopVal = sectionsTopUpdater.value[2]._currentTop;

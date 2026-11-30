@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="none">
+  <rect width="320" height="180" rx="10" fill="#0B1220"/>
+  <rect x="0.5" y="0.5" width="319" height="179" rx="9.5" stroke="#1E293B"/>
+  <!-- Social Feed Card 1 -->
+  <rect x="36" y="14" width="248" height="94" rx="8" fill="#111C30" stroke="#1E293B"/>
+  <circle cx="56" cy="34" r="10" fill="#5BE3CE" fill-opacity="0.85"/>
+  <rect x="74" y="26" width="68" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="74" y="36" width="44" height="4" rx="2" fill="#64748B"/>
+  <rect x="234" y="26" width="38" height="14" rx="7" fill="#112B3A"/>
+  <rect x="242" y="31" width="22" height="4" rx="2" fill="#5BE3CE"/>
+  <!-- Post content -->
+  <rect x="48" y="54" width="224" height="6" rx="3" fill="#94A3B8"/>
+  <rect x="48" y="66" width="174" height="6" rx="3" fill="#475569"/>
+  <!-- Like / Comment bar -->
+  <path d="M54 88c0-2.5 2-4.5 4.5-4.5 1.5 0 2.8.8 3.5 2 .7-1.2 2-2 3.5-2 2.5 0 4.5 2 4.5 4.5 0 4.5-8 8.5-8 8.5s-8-4-8-8.5z" fill="#F43F5E"/>
+  <rect x="76" y="88" width="22" height="5" rx="2.5" fill="#94A3B8"/>
+  <rect x="114" y="85" width="14" height="11" rx="3" stroke="#5BE3CE" stroke-width="1.8"/>
+  <rect x="134" y="88" width="26" height="5" rx="2.5" fill="#94A3B8"/>
+  <!-- Comment / Feed Card 2 -->
+  <rect x="36" y="118" width="248" height="48" rx="8" fill="#111C30" stroke="#1E293B"/>
+  <circle cx="56" cy="142" r="9" fill="#38BDF8" fill-opacity="0.8"/>
+  <rect x="74" y="132" width="136" height="6" rx="3" fill="#CBD5E1"/>
+  <rect x="74" y="144" width="96" height="5" rx="2.5" fill="#64748B"/>
+  <circle cx="264" cy="142" r="7" fill="#112B3A"/>
+  <path d="M261 142l2 2 4-4" stroke="#5BE3CE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

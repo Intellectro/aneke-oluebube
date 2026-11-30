@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="none">
+  <rect width="320" height="180" rx="10" fill="#0B1220"/>
+  <rect x="0.5" y="0.5" width="319" height="179" rx="9.5" stroke="#1E293B"/>
+  <!-- Stylized map grid & roads -->
+  <path d="M0 52L320 90M0 128L320 74M88 0L128 180M232 0L198 180" stroke="#1E293B" stroke-width="3"/>
+  <path d="M0 86Q110 62 190 105T320 120" stroke="#163245" stroke-width="5" fill="none"/>
+  <!-- Search pill -->
+  <rect x="20" y="14" width="164" height="24" rx="12" fill="#111C30" stroke="#334155"/>
+  <circle cx="34" cy="26" r="4" stroke="#5BE3CE" stroke-width="1.6"/>
+  <rect x="44" y="23" width="90" height="5" rx="2.5" fill="#94A3B8"/>
+  <!-- Map pins -->
+  <circle cx="116" cy="76" r="14" fill="#5BE3CE" fill-opacity="0.16"/>
+  <path d="M116 62c-5 0-9 4-9 9 0 6.5 9 15 9 15s9-8.5 9-15c0-5-4-9-9-9z" fill="#5BE3CE"/>
+  <circle cx="116" cy="71" r="3.5" fill="#0F172A"/>
+
+  <circle cx="222" cy="64" r="11" fill="#38BDF8" fill-opacity="0.18"/>
+  <path d="M222 53c-4 0-7 3-7 7 0 5 7 11.5 7 11.5s7-6.5 7-11.5c0-4-3-7-7-7z" fill="#38BDF8"/>
+  <circle cx="222" cy="60" r="2.5" fill="#0F172A"/>
+
+  <circle cx="256" cy="116" r="10" fill="#A78BFA" fill-opacity="0.18"/>
+  <path d="M256 106c-3.5 0-6.5 3-6.5 6.5 0 4.5 6.5 10.5 6.5 10.5s6.5-6 6.5-10.5c0-3.5-3-6.5-6.5-6.5z" fill="#A78BFA"/>
+  <circle cx="256" cy="112.5" r="2.2" fill="#0F172A"/>
+  <!-- Floating place card -->
+  <rect x="20" y="114" width="154" height="50" rx="8" fill="#111C30" stroke="#1E293B"/>
+  <rect x="30" y="124" width="32" height="30" rx="5" fill="#112B3A"/>
+  <rect x="70" y="126" width="76" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="70" y="138" width="54" height="5" rx="2.5" fill="#64748B"/>
+  <rect x="70" y="148" width="32" height="5" rx="2.5" fill="#5BE3CE"/>
+</svg>

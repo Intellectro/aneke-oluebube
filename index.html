@@ -2,35 +2,192 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico" type="image/x-icon">
-    <link rel="shortcut icon" href="/src/assets/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="Aneke Oluebube Samuel [Dev Intellectro]">
-    <meta name="description" content="I’m a Fullstack Developer passionate about crafting accessible, pixel-perfect user interfaces that blend thoughtful design with robust engineering. My favorite work lies at the intersection of design and development, creating experiences that not only look great but are meticulously built for performance and usability." />
-    <meta name="keywords" content="Vuejs, Tailwindcss, Vue-Router, Vue-Motion, KalimahIcons, Vuex" />
 
-    <meta property="og:title" content="Dev Intellectro's Portfolio">
-    <meta property="og:description" content="I’m a Fullstack Developer passionate about crafting accessible, pixel-perfect user interfaces that blend thoughtful design with robust engineering.">
-    <meta property="og:image" content="https://aneke-oluebube.vercel.app/assets/icons/logo.png">
-    <meta property="og:image:alt" content="Peace, Love And Humility">
-    <meta property="og:url" content="https://aneke-oluebube.vercel.app">
-    <meta property="og:type" content="website">
+    <!-- Primary SEO Meta Tags -->
+    <title>Aneke Oluebube Samuel (Dev Intellectro) — Full-Stack Developer</title>
+    <meta
+      name="title"
+      content="Aneke Oluebube Samuel (Dev Intellectro) — Full-Stack Developer"
+    />
+    <meta
+      name="description"
+      content="Portfolio of Aneke Oluebube Samuel (Dev Intellectro), a Full-Stack Developer building accessible, high-performance web apps with React, Vue, TypeScript, and Node.js."
+    />
+    <meta
+      name="keywords"
+      content="Aneke Oluebube Samuel, Dev Intellectro, Full-Stack Developer, Software Engineer, React Developer, Vue Developer, TypeScript, Node.js, Express, Pinia, TanStack Query, MongoDB, Redis, BullMQ, Tailwind CSS, Web Developer Portfolio, Nigeria Software Engineer"
+    />
+    <meta name="author" content="Aneke Oluebube Samuel (Dev Intellectro)" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://aneke-oluebube.vercel.app/" />
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Dev Intellectro's Portfolio">
-    <meta name="twitter:description" content="I’m a Fullstack Developer passionate about crafting accessible, pixel-perfect user interfaces that blend thoughtful design with robust engineering.">
-    <meta name="twitter:image" content="https://aneke-oluebube.vercel.app/assets/icons/logo.png">
-    <meta name="twitter:site" content="@devintellectro">
+    <!-- Favicons & Web Manifest -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
-    <meta name="pinterest-rich-pin" content="true">
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aneke Oluebube Samuel — Dev Intellectro" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://aneke-oluebube.vercel.app/" />
+    <meta
+      property="og:title"
+      content="Aneke Oluebube Samuel (Dev Intellectro) — Full-Stack Developer"
+    />
+    <meta
+      property="og:description"
+      content="Full-Stack Developer crafting accessible, high-performance dashboards, storefronts, and scalable web applications with React, Vue, TypeScript, and Node.js."
+    />
+    <meta
+      property="og:image"
+      content="https://aneke-oluebube.vercel.app/og-image.png"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://aneke-oluebube.vercel.app/og-image.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Aneke Oluebube Samuel (Dev Intellectro) — Full-Stack Software Engineer Portfolio"
+    />
 
-    <meta name="theme-color" content="#0f172a">
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@devintellectro" />
+    <meta name="twitter:creator" content="@devintellectro" />
+    <meta
+      name="twitter:title"
+      content="Aneke Oluebube Samuel (Dev Intellectro) — Full-Stack Developer"
+    />
+    <meta
+      name="twitter:description"
+      content="Full-Stack Developer crafting accessible, high-performance web applications with React, Vue, TypeScript, and Node.js."
+    />
+    <meta
+      name="twitter:image"
+      content="https://aneke-oluebube.vercel.app/og-image.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Aneke Oluebube Samuel (Dev Intellectro) — Full-Stack Software Engineer Portfolio"
+    />
 
-    <link rel="canonical" href="https://aneke-oluebube.vercel.app">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
-    <title>Aneke Oluebube Samuel</title>
+    <!-- Pinterest -->
+    <meta name="pinterest-rich-pin" content="true" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://aneke-oluebube.vercel.app/#person",
+            "name": "Aneke Oluebube Samuel",
+            "alternateName": "Dev Intellectro",
+            "jobTitle": "Full-Stack Developer",
+            "description": "Full-Stack Software Engineer specializing in React, Vue, TypeScript, Node.js, Express, MongoDB, and secure, accessible web applications.",
+            "url": "https://aneke-oluebube.vercel.app/",
+            "image": "https://aneke-oluebube.vercel.app/og-image.png",
+            "email": "mailto:oluebubeaneke247@gmail.com",
+            "sameAs": [
+              "https://github.com/intellectro",
+              "https://www.linkedin.com/in/dev-ai",
+              "https://www.tiktok.com/@dev.ai"
+            ],
+            "knowsAbout": [
+              "React",
+              "Vue.js",
+              "TypeScript",
+              "JavaScript",
+              "Node.js",
+              "Express.js",
+              "Pinia",
+              "TanStack Query",
+              "Tailwind CSS",
+              "MongoDB",
+              "Redis",
+              "BullMQ",
+              "Web Security"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://aneke-oluebube.vercel.app/#website",
+            "name": "Aneke Oluebube Samuel — Dev Intellectro Portfolio",
+            "url": "https://aneke-oluebube.vercel.app/",
+            "description": "Portfolio showcasing full-stack web engineering projects, experience, and technical capabilities of Aneke Oluebube Samuel.",
+            "publisher": {
+              "@id": "https://aneke-oluebube.vercel.app/#person"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://aneke-oluebube.vercel.app/#projects",
+            "name": "Featured Software Projects",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Salesive — Merchant & Admin Dashboard",
+                "url": "https://app.salesive.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Biliik — Digital Utility & VTU Platform",
+                "url": "https://biliik.vercel.app"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Gyvio — Social Rewards Platform",
+                "url": "https://gyvio.app"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Clipframe — Browser Video Trimmer & Cropper",
+                "url": "https://intellectro-clipframe.vercel.app"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Medirian — Local Places Discovery App",
+                "url": "https://intellectro-medirian.vercel.app"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Vendor — Salesive Client E-Commerce Storefront",
+                "url": "https://demo.vendor.com.ng"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Fonts (only families used in the app) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400..800;1,400..800&family=Nunito:ital,wght@0,400..800;1,400..800&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div id="app"></div>

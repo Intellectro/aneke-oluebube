@@ -27,10 +27,10 @@
         <div class="h-full flex flex-col gap-y-2 md:gap-y-10 px-10">
             <div class="flex flex-col gap-y-5">
                 <div class="flex flex-col leading-tight gap-y-[13px] text-slate-200">
-                    <div class="text-[37px] uppercase md:text-[45px] font-bold text-pretty tracking-tighter leading-10 lg:leading-11" style="font-family: 'Poppins', sans-serif;">{{utils.devName}}</div>
-                    <div class="text-[14.5px] md:text-[16.5px] uppercase font-semibold">{{utils.devStack}}</div>
+                    <h1 class="text-[37px] uppercase md:text-[45px] font-bold text-pretty tracking-tighter leading-10 lg:leading-11" style="font-family: 'Poppins', sans-serif;">{{utils.devName}}</h1>
+                    <h2 class="text-[14.5px] md:text-[16.5px] uppercase font-semibold">{{utils.devStack}}</h2>
                 </div>
-                <div class="text-[15px] md:text-base font-medium text-slate-400 text-pretty" v-html="utils.devShortNote" />
+                <p class="text-[15px] md:text-base font-medium text-slate-400 text-pretty" v-html="utils.devShortNote" />
             </div>
             <div class="flex flex-col gap-y-8">
                 <div class="flex flex-col gap-y-3">
@@ -40,22 +40,22 @@
                     </div>
                 </div>
                 <div class="flex flex-wrap gap-y-3 items-center gap-x-5">
-                    <a target="_blank" href="https://github.com/intellectro">
+                    <a target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" href="https://github.com/intellectro">
                         <AnFilledGithub class="text-[25px] text-slate-200" />
                     </a>
-                    <a target="_blank" href="https://linkedin/in/dev-ai">
+                    <a target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" href="https://www.linkedin.com/in/dev-ai">
                         <AkLinkedinV1Fill class="text-[25px] text-slate-200" />
                     </a>
-                    <a target="_blank" href="https://www.tiktok.com/@dev.ai">
+                    <a target="_blank" rel="noopener noreferrer" aria-label="TikTok profile" href="https://www.tiktok.com/@dev.ai">
                         <AnFilledTikTok class="text-[25px] text-slate-200" />
                     </a>
-                    <a target="_blank" href="https://wa.me/+2347036616087">
+                    <a target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" href="https://wa.me/+2347036616087">
                         <BsWhatsapp class="text-[25px] text-slate-200" />
                     </a>
-                    <a target="_blank" href="mailto:oluebubeaneke247@gmail.com?subject=">
+                    <a target="_blank" rel="noopener noreferrer" aria-label="Send an email" href="mailto:oluebubeaneke247@gmail.com?subject=">
                         <MdSharpMarkEmailRead class="text-[22px] text-slate-200" />
                     </a>
-                    <a target="_blank" href="tel:+2347036616087">
+                    <a target="_blank" rel="noopener noreferrer" aria-label="Call phone number" href="tel:+2347036616087">
                         <BsTelephoneOutboundFill class="text-[22px] text-slate-200" />
                     </a>
                 </div>
