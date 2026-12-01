@@ -18,19 +18,16 @@
         <div class="px-10 flex flex-col gap-y-4">
             <router-link
                 to="/"
-                class="group inline-flex items-center gap-x-2 text-[14px] md:text-[15px] font-bold text-chip-text w-fit transition duration-300"
+                class="group inline-flex items-center gap-x-2 font-sans text-[14px] font-medium tracking-tight text-chip-text w-fit transition duration-300"
             >
                 <BsArrowLeft class="text-[16px] transition-transform duration-300 group-hover:-translate-x-1" />
                 <span>Aneke Oluebube Samuel</span>
             </router-link>
             <div class="flex flex-col gap-y-2">
-                <h1
-                    class="text-[32px] md:text-[44px] font-bold tracking-tight text-slate-200 leading-tight"
-                    style="font-family: 'Poppins', sans-serif;"
-                >
+                <h1 class="font-display text-[32px] md:text-[42px] font-bold tracking-[-0.03em] text-slate-100 leading-tight">
                     Past Projects
                 </h1>
-                <p class="text-[14px] md:text-[15.5px] font-medium text-slate-400 max-w-2xl">
+                <p class="text-[14.5px] md:text-[15.5px] font-normal leading-relaxed text-slate-400 max-w-2xl">
                     An archive of earlier products, tools, and full-stack experiments I previously built.
                 </p>
             </div>
